@@ -3,4 +3,4 @@
 
 
 
-Lite mer av mig hittar ni #Jonathan.
+Lite mer info om mig hittar ni [Här](https://github.com/SANDQVISTT/vh-slut_g/issues/1)
